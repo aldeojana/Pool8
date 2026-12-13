@@ -55,7 +55,7 @@ class MainActivity : AppCompatActivity() {
     private fun launch() {
         Log.d(TAG, "launch")
         val gameIntent = packageManager.getLaunchIntentForPackage(gamePackage)
-        if (gameintent == null) {
+        if (intent == null) {
             launchPlayStore()
         } else {
             Log.d(TAG, "launchGame")
