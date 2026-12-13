@@ -14,7 +14,7 @@
         android:layout_gravity="center"
         android:visibility="gone">
 
-        <app.hack.eightballpool.Normal
+        <app.aldeushot8.Normal
             android:id="@+id/normal"
             android:layout_width="@dimen/canvasWidth"
             android:layout_height="@dimen/canvasHeight"
@@ -22,7 +22,7 @@
             android:layout_marginTop="@dimen/canvasMarginTop"
             android:visibility="gone" />
 
-        <app.hack.eightballpool.Trickshot
+        <app.aldeushot8.Trickshot
             android:id="@+id/trickshot"
             android:layout_width="@dimen/canvasWidth"
             android:layout_height="@dimen/canvasHeight"
@@ -30,7 +30,7 @@
             android:layout_marginTop="@dimen/canvasMarginTop"
             android:visibility="gone" />
 
-        <app.hack.eightballpool.NineBall
+        <app.aldeushot8.NineBall
             android:id="@+id/nineBall"
             android:layout_width="@dimen/canvasWidth"
             android:layout_height="@dimen/canvasHeight"
