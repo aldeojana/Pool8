@@ -20,6 +20,7 @@
             android:layout_height="@dimen/canvasHeight"
             android:layout_centerHorizontal="true"
             android:layout_marginTop="@dimen/canvasMarginTop"
+            android:translationX="-40px"
             android:visibility="gone" />
 
         <app.aldeushot8.Trickshot
