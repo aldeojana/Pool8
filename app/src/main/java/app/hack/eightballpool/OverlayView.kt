@@ -5,7 +5,7 @@ import android.util.Log
 import android.view.HapticFeedbackConstants
 import android.view.View
 import androidx.core.view.isVisible
-import app.hack.eightballpool.databinding.BoardOverlayBinding
+import app.aldeushot8.databinding.BoardOverlayBinding
 
 class OverlayView(
     val binding: BoardOverlayBinding,
