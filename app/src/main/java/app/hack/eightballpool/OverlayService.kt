@@ -21,7 +21,7 @@ import android.widget.ImageButton
 import androidx.core.app.NotificationCompat
 import androidx.core.content.res.ResourcesCompat
 import androidx.core.view.isVisible
-import app.hack.eightballpool.databinding.BoardOverlayBinding
+import app.aldeushot8.databinding.BoardOverlayBinding
 
 
 class OverlayService : Service() {
