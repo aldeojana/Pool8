@@ -1,4 +1,3 @@
-
 package app.aldeushot8
 
 import android.content.res.Resources
