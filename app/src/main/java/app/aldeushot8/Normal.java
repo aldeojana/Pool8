@@ -115,28 +115,28 @@ public class Normal extends View {
         super.onDraw(canvas);
 
         // Middle top
-        canvas.drawLine(xCircle, yCircle - radius, getWidth() / 2f, 3, shadow);
-        canvas.drawLine(xCircle, yCircle - radius, getWidth() / 2f, 3, line);
+        canvas.drawLine(xCircle, yCircle - radius, getWidth() / 2f, 0, shadow);
+        canvas.drawLine(xCircle, yCircle - radius, getWidth() / 2f, 0, line);
 
         // Middle bottom
-        canvas.drawLine(xCircle, yCircle + radius, getWidth() / 2f, getHeight() - 3, shadow);
-        canvas.drawLine(xCircle, yCircle + radius, getWidth() / 2f, getHeight() - 3, line);
+        canvas.drawLine(xCircle, yCircle + radius, getWidth() / 2f, getHeight(), shadow);
+        canvas.drawLine(xCircle, yCircle + radius, getWidth() / 2f, getHeight(), line);
 
         // Top left
-        canvas.drawLine(xCircle - (70 / 100f * radius), yCircle - (70 / 100f * radius), 10, 10, shadow);
-        canvas.drawLine(xCircle - (70 / 100f * radius), yCircle - (70 / 100f * radius), 10, 10, line);
+        canvas.drawLine(xCircle - (70 / 100f * radius), yCircle - (70 / 100f * radius), 0, 0, shadow);
+        canvas.drawLine(xCircle - (70 / 100f * radius), yCircle - (70 / 100f * radius), 0, 0, line);
 
         // Top right
-        canvas.drawLine(xCircle + (70 / 100f * radius), yCircle - (70 / 100f * radius), getWidth() - 10, 10, shadow);
-        canvas.drawLine(xCircle + (70 / 100f * radius), yCircle - (70 / 100f * radius), getWidth() - 10, 10, line);
+        canvas.drawLine(xCircle + (70 / 100f * radius), yCircle - (70 / 100f * radius), getWidth(), 0, shadow);
+        canvas.drawLine(xCircle + (70 / 100f * radius), yCircle - (70 / 100f * radius), getWidth(), 0, line);
 
         // Bottom left
-        canvas.drawLine(xCircle - (70 / 100f * radius), yCircle + (70 / 100f * radius), 10, getHeight() - 10, shadow);
-        canvas.drawLine(xCircle - (70 / 100f * radius), yCircle + (70 / 100f * radius), 10, getHeight() - 10, line);
+        canvas.drawLine(xCircle - (70 / 100f * radius), yCircle + (70 / 100f * radius), 0, getHeight(), shadow);
+        canvas.drawLine(xCircle - (70 / 100f * radius), yCircle + (70 / 100f * radius), 0, getHeight(), line);
 
         // Bottom right
-        canvas.drawLine(xCircle + (70 / 100f * radius), yCircle + (70 / 100f * radius), getWidth() - 10, getHeight() - 10, shadow);
-        canvas.drawLine(xCircle + (70 / 100f * radius), yCircle + (70 / 100f * radius), getWidth() - 10, getHeight() - 10, line);
+        canvas.drawLine(xCircle + (70 / 100f * radius), yCircle + (70 / 100f * radius), getWidth(), getHeight(), shadow);
+        canvas.drawLine(xCircle + (70 / 100f * radius), yCircle + (70 / 100f * radius), getWidth(), getHeight(), line);
 
         canvas.drawCircle(xCircle, yCircle, radius, circle);
     }
