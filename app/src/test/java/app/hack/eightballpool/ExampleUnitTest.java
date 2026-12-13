@@ -1,4 +1,4 @@
-package app.hack.eightballpool;
+package app.aldeushot8;
 
 import org.junit.Test;
 
